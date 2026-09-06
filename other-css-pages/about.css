@@ -428,6 +428,7 @@
 }
 .footer-col{
     flex: 1 1 160px;
+    min-width: 0;
 }
 .footer-logo{
     height: 28px;
@@ -472,9 +473,10 @@
     text-decoration: underline;
 }
 .audit-badge{
-    width: 180px;
+    width: 100%;
     margin-top: 20px;
     border-radius: 20px;
+    max-width: 180px;
 }
 .footer-bottom{
     display: flex;
@@ -523,7 +525,7 @@
     }
 }
 
-@media (min-width: 767px) {
+@media (max-width: 767px) {
 
     .about-mega-menu,
     .about-mega-menu-single {
@@ -547,5 +549,20 @@
 @media (max-width: 767px){
     .founder-info{
         text-align: center;
+    }
+}
+@media (max-width: 767px){
+    .footer-top{
+        gap: 20px;
+    }
+    .footer-brand{
+        flex: 1 1 100%;
+    }
+    .footer-col{
+        flex: 1 1 calc(50% - 10px);
+    }
+    .footer-bottom{
+        align-items: flex-start;
+        flex-direction: column;
     }
 }

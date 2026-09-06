@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "inter", sans-serif;
+}
+
+
+
+.about-navbar {
+    background-color: #2d1b4e;
+    padding: 2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.about-brand {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 0.5rem;
+}
+
+.about-logo-disp {
+    height: 28px;
+}
+
+.about-nav-links .nav-link {
+    color: #fff;
+    font-weight: 500;
+    padding: 0.5rem 1.25rem;
+}
+
+.about-nav-links .nav-link:hover {
+    color: #f4a6c1;
+}
+
+.about-signup-btn {
+    background-color: #f0eaf9;
+    color: #2d1b4e;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+}
+
+.about-mega-menu {
+    background-color: #fff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    padding: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.about-mega-menu:not(.about-mega-menu-single) {
+    min-width: 480px;
+}
+
+.about-mega-menu-single {
+    min-width: 320px;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.about-mega-menu.show {
+    display: flex;
+}
+
+.about-mega-item {
+    display: flex;
+    align-items: flex-start;
+    text-decoration: none;
+    color: inherit;
+    gap: 0.75rem;
+}
+
+.about-mega-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.about-title {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #2d1b4e;
+}
+
+.about-intro {
+    background-color: #fff;
+}
+
+.about-heading {
+    font-weight: 700;
+    font-size: 1.75rem;
+    color: #2d1b4e;
+    margin-bottom: 1rem;
+}
+
+.about-text {
+    color: #495057;
+}
+
+.about-desc {
+    display: block;
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+.about-icon-teal {
+    background-color: #e0f7f7;
+    color: #2ec4c4;
+}
+
+.about-mega-menu::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 2rem;
+    width: 16px;
+    height: 16px;
+    background-color: #fff;
+    transform: rotate(45deg);
+    box-shadow: -3px -3px 5px rgba(0, 0, 0, 0.02);
+}
+
+.about-mega-menu {
+    position: relative;
+}
+
+.about-mega-title {
+    display: block;
+    font-weight: 700;
+    color: #2d1b4e;
+    font-size: 0.95rem;
+}
+
+.about-mega-desc {
+    display: block;
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+.chats-area {
+    background-color: #f8f8f8;
+    padding-bottom: 40px;
+    padding-top: 80px;
+}
+
+.chat-card {
+    background-color: #ffffff;
+    padding: 30px 10px;
+}
+
+.chat-icons {
+    width: 80px;
+    height: 80px;
+    margin-top: 28px;
+}
+
+.chat-card-title {
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #2d1b4e;
+}
+
+.chat-card-text {
+    color: #6c757d;
+    margin-bottom: 24px;
+}
+
+.chat-link {
+    color: #62d8d9;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.chat-link:hover {
+    text-decoration: underline;
+}
+
+.chat-link span {
+    display: inline-block;
+    font-size: 12px;
+    margin-left: -4px;
+}
+
+.sm-info {
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.sm-cta-box {
+    background-color: #fde9f1;
+    border-radius: 24px;
+    padding: 80px 40px;
+}
+
+.sm-cta-hding {
+    color: #2d1b4e;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.sm-cta-sub {
+    color: #6c757d;
+    margin-bottom: 36px;
+}
+
+.sm-cta-icons {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.sm-cta-icons img {
+    width: 40px;
+    height: 40px;
+}
+
+.ab-footer {
+    background-color: #2E1760;
+    color: #fff;
+    padding: 60px 0 30px;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-brand {
+    flex: 1 1 220px;
+}
+
+.footer-col {
+    flex: 1 1 160px;
+    min-width: 0;
+}
+
+.footer-logo {
+    height: 28px;
+    margin-bottom: 20px;
+}
+
+.country-select {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 8px 14px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.flag-icon {
+    width: 18px;
+}
+
+.dropdown-arrow {
+    font-size: 10px;
+}
+
+.footer-heading {
+    color: #b39ddb;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a,
+.footer-email,
+.footer-phone {
+    color: #e6e0f5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-col ul li a:hover,
+.footer-email:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.audit-badge {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 20px;
+    max-width: 180px;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    gap: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-bottom: 20px;
+}
+
+.app-badges {
+    display: flex;
+    gap: 12px;
+}
+
+.app-badges img {
+    height: 25px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.social-icons img {
+    height: 16px;
+    width: 16px;
+}
+
+.footer-copyright,
+.footer-address {
+    font-size: 14px;
+    color: #b8aede;
+    line-height: 1.6;
+}
+
+.footer-address {
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 992px) {
+    .about-navbar .dropdown:hover .about-mega-menu {
+        display: block;
+    }
+
+    .about-navbar .dropdown:hover .about-mega-menu-single {
+        display: flex;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .about-mega-menu,
+    .about-mega-menu-single {
+        position: static;
+        width: 100%;
+        min-width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .about-mega-menu .row {
+        display: block;
+    }
+
+    .about-mega-menu .col-6 {
+        width: 100%;
+    }
+}
+@media (max-width: 767px) {
+    .footer-top{
+        gap: 20px;
+    }
+    .footer-brand{
+        flex: 1 1 100%;
+    }
+    .footer-col{
+        flex: 1 1 calc(50% - 10px);
+    }
+    .footer-bottom{
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
