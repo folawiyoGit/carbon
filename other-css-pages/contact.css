@@ -389,17 +389,21 @@
         width: 100%;
     }
 }
+
 @media (max-width: 767px) {
-    .footer-top{
+    .footer-top {
         gap: 20px;
     }
-    .footer-brand{
+
+    .footer-brand {
         flex: 1 1 100%;
     }
-    .footer-col{
+
+    .footer-col {
         flex: 1 1 calc(50% - 10px);
     }
-    .footer-bottom{
+
+    .footer-bottom {
         align-items: flex-start;
         flex-direction: column;
     }

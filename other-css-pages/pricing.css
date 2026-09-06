@@ -354,6 +354,11 @@ body {
 }
 
 @media (max-width: 767px) {
+    .mega-menu {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
     .footer-p-box .row {
         text-align: center;
     }

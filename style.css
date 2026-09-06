@@ -452,6 +452,7 @@
 .calc-apply-btn {
     width: 100%;
 }
+
 .loanP-section {
     background-color: #fdf6f0;
 }
@@ -493,10 +494,11 @@
 .prod-card-highlight {
     border: 2px solid #c2185b;
 }
-.prod-car-top{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+
+.prod-car-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .prod-label {
@@ -541,7 +543,7 @@
     flex-grow: 1;
 }
 
-.spec-row{
+.spec-row {
     display: flex;
     justify-content: space-between;
     padding: 0.5rem 0;
@@ -552,11 +554,13 @@
     color: #6c757d;
     font-size: 0.9rem;
 }
-.spec-value{
+
+.spec-value {
     font-weight: 600;
     color: #1a1a2e;
     font-size: 0.9rem;
 }
+
 .spec-highlight {
     color: #c2185b;
 }
@@ -718,11 +722,13 @@
 .already-text {
     color: #495057;
 }
-.HTW-part{
+
+.HTW-part {
     background-color: #fff;
     padding: 5rem;
 }
-.intro-point{
+
+.intro-point {
     color: #c2185b;
     font-weight: 700;
     font-size: 0.85rem;
@@ -730,29 +736,34 @@
     margin-bottom: 0.5rem;
     text-align: center;
 }
-.how-int{
+
+.how-int {
     color: #c2185b;
     font-weight: 700;
     font-size: 0.85rem;
     letter-spacing: 1px;
     margin-bottom: 0.5rem;
 }
-.how-hd{
+
+.how-hd {
     font-weight: 700;
     font-size: 2rem;
     color: #1a1a2e;
 }
-.how-stt{
+
+.how-stt {
     color: #495057;
 }
-.st-box{
+
+.st-box {
     background-color: #fdf1ea;
     border-radius: 16px;
     padding: 1.25rem 1rem;
     text-align: center;
     margin-bottom: 1.25rem;
 }
-.st-time{
+
+.st-time {
     color: #c2185b;
     font-weight: 700;
     font-size: 0.75rem;
@@ -760,7 +771,8 @@
     margin-bottom: 1.5rem;
     text-align: center;
 }
-.st-im-wrap{
+
+.st-im-wrap {
     position: relative;
     width: 70px;
     height: 70px;
@@ -772,49 +784,57 @@
     justify-content: center;
 }
 
-.st-title{
+.st-title {
     font-size: 1.05rem;
     font-weight: 700;
     color: #1a1a2e;
     text-align: left;
     margin-bottom: 0.5rem;
 }
-.st-desc{
+
+.st-desc {
     color: #495057;
     font-size: 0.9rem;
     text-align: left;
     margin: 0;
 }
-.why-carbon{
+
+.why-carbon {
     background-color: #fff;
 }
-.why-WT{
+
+.why-WT {
     color: #c2185b;
     font-weight: 700;
     font-size: 0.85rem;
     letter-spacing: 1px;
     margin-bottom: 0.5rem;
 }
-.why-carbon-inner{
+
+.why-carbon-inner {
     background-color: #fdf1ea;
     border-radius: 24px;
     padding: 3rem;
 }
-.why-hd{
+
+.why-hd {
     font-weight: 700;
     font-size: 1.85rem;
     color: #1a1a2e;
 }
-.why.stt{
+
+.why.stt {
     color: #495057
 }
-.why-card{
+
+.why-card {
     background: #fff;
     padding: 2rem;
     border-radius: 16px;
     height: 100%;
 }
-.why-im-box{
+
+.why-im-box {
     width: 48px;
     height: 48px;
     border-radius: 10px;
@@ -825,79 +845,94 @@
     margin-bottom: 1.5rem;
     font-size: 1.25rem;
 }
-.why-im-box img{
+
+.why-im-box img {
     width: 40px;
     height: 40px;
 }
-.why-title{
+
+.why-title {
     font-weight: 700;
     color: #1a1a2e;
     margin-bottom: 0.75rem;
 }
-.why-desc{
+
+.why-desc {
     color: #495057;
     font-size: 0.95rem;
 }
-.more-loan{
+
+.more-loan {
     background-color: #322b4a;
     color: #fff;
 }
-.ml-start{
+
+.ml-start {
     color: #f06292;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 1px;
     margin-bottom: 0.5rem;
 }
-.ml-hding{
+
+.ml-hding {
     font-size: 2rem;
     font-weight: 700;
     color: #fff;
 }
-.ml-stt{
+
+.ml-stt {
     color: #cfcbdb;
 }
-.ml-card{
+
+.ml-card {
     background-color: #3d3557;
     border-radius: 16px;
     padding: 2rem;
 }
-.ml-card-label{
+
+.ml-card-label {
     color: #f06292;
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 1px;
     margin-bottom: 0.75rem;
 }
-.ml-card-title{
+
+.ml-card-title {
     font-weight: 700;
     font-size: 1.5rem;
     color: #fff;
     margin-bottom: 0.75rem;
 }
-.ml-card-desc{
+
+.ml-card-desc {
     color: #cfcbdb;
     margin-bottom: 1.5rem;
 }
-.ml-list{
+
+.ml-list {
     list-style: none;
     padding: 0;
     margin: 0 0 1.5rem;
-   border-top: 1px solid #504a68;
-   padding-top: 1.25rem;
+    border-top: 1px solid #504a68;
+    padding-top: 1.25rem;
 }
-.ml-list li{
+
+.ml-list li {
     color: #e0dcee;
     margin-bottom: 1rem;
     display: flex;
     gap: 0.6rem;
 }
-.ml-list li i{
-   color: #f06292;
-   flex-shrink: 0;
-   margin-top: 0.3rem;
+
+.ml-list li i {
+    color: #f06292;
+    flex-shrink: 0;
+    margin-top: 0.3rem;
 }
-.ml-price{
+
+.ml-price {
     color: #fff;
     font-weight: 700;
     font-size: 1.5rem;
@@ -905,120 +940,145 @@
     padding-top: 1.25rem;
     margin: 0;
 }
-.ml-price-amount{
+
+.ml-price-amount {
     font-size: 1.5rem;
 }
-.ml-img-wrap{
+
+.ml-img-wrap {
     position: relative;
     display: flex;
     justify-content: center;
 }
-.ml-img{
+
+.ml-img {
     position: relative;
     z-index: 2;
     max-width: 100%;
 }
-.ready-move{
+
+.ready-move {
     background-color: #fff;
 }
-.ready-card{
+
+.ready-card {
     background-color: #fdf1ea;
     border-radius: 24px;
     padding: 3rem 2rem;
     margin-bottom: 2.5rem;
 }
-.ready-hding{
+
+.ready-hding {
     color: #1a1a2e;
     font-size: 2rem;
     font-weight: 700;
     margin-bottom: 0.75rem;
 }
-.ready-stt{
+
+.ready-stt {
     color: #495057;
     margin-bottom: 2rem;
 }
-.ready-buttons{
+
+.ready-buttons {
     display: flex;
     justify-content: center;
     gap: 1rem;
     flex-wrap: wrap;
 }
-.ready-row{
+
+.ready-row {
     display: flex;
     justify-content: center;
     gap: 2rem;
     flex-wrap: wrap;
 }
-.ready-props{
+
+.ready-props {
     display: flex;
     align-items: center;
     gap: 0.5rem;
     font-size: 0.95rem;
     color: #333;
 }
-.ready-icon{
+
+.ready-icon {
     width: 28px;
     height: 28px;
 }
-.lp-footer{
+
+.lp-footer {
     background-color: #fff;
     padding-top: 2rem;
     padding-bottom: 2rem;
 }
-.footer-p-box{
+
+.footer-p-box {
     background-color: #c2185b;
     border-radius: 24px;
     padding: 3rem 2.5rem;
 }
-.footer-hding{
+
+.footer-hding {
     color: #fff;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 1px;
     margin-bottom: 1.25rem;
 }
-.footer-links{
+
+.footer-links {
     list-style: none;
     padding: 0;
     margin: 0;
 }
-.footer-links li{
+
+.footer-links li {
     margin-bottom: 0.9rem;
 }
-.footer-links a{
+
+.footer-links a {
     color: #f3c6d9;
     text-decoration: none;
     font-size: 0.95rem;
 }
-.footer-links a:hover{
+
+.footer-links a:hover {
     color: #fff;
     text-decoration: underline;
 }
-.footer-con-line{
+
+.footer-con-line {
     color: #f3c6d9;
     margin-bottom: 0.4rem;
 }
-.footer-con-line a{
+
+.footer-con-line a {
     color: #f3c6d9;
     text-decoration: underline;
 }
-.footer-sm-badges{
+
+.footer-sm-badges {
     display: flex;
     gap: 0.75rem;
     margin: 1.5rem 0 1.25rem;
 }
-.footer-sm-badges img{
+
+.footer-sm-badges img {
     height: 40px;
 }
-.footer-sms-icons{
+
+.footer-sms-icons {
     display: flex;
     gap: 1rem;
 }
-.footer-xx{
+
+.footer-xx {
     width: 18px;
     height: 18px;
 }
-.footer-sms-icons a{
+
+.footer-sms-icons a {
     width: 24px;
     height: 24px;
 
@@ -1029,16 +1089,19 @@
     justify-content: center;
     text-decoration: none;
 }
-.footer-aud-log{
+
+.footer-aud-log {
     max-width: 170px;
-     border-radius: 8px;
+    border-radius: 8px;
 }
-.footer-discl{
-    padding: 2rem 0,5rem 1rem;
+
+.footer-discl {
+    padding: 2rem 1rem;
     margin-top: 50px;
     margin-bottom: 35px;
 }
-.footer-aud-log p{
+
+.footer-aud-log p {
     color: #495057;
     font-size: 2px;
     margin-bottom: 1rem;
@@ -1066,22 +1129,26 @@
         flex-direction: column;
     }
 }
+
 @media (max-width: 576px) {
-    .loan-buttons{
+    .loan-buttons {
         flex-direction: column;
         width: 100%;
     }
-    .loan-buttons .btn{
+
+    .loan-buttons .btn {
         width: 100%;
     }
 }
+
 @media (max-width: 576px) {
-    .ml-img-wrap{
+    .ml-img-wrap {
         display: none;
     }
 }
-@media (max-width: 576px){
-    .footer-sm-badges{
+
+@media (max-width: 576px) {
+    .footer-sm-badges {
         flex-direction: column;
         align-items: flex-start;
     }
